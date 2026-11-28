@@ -255,7 +255,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-**Anushka Chaudhary** - [@anushka-cseatmnc](https://github.com/anushka-cseatmnc)
+**Ritu Kumari**
 
 ### Team Members
 - **Anushka** (23MIM10062) - AI Integration & Backend Lead
